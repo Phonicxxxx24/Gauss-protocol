@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { Phase } from './GaussSimulation';
+import type { Phase } from './GaussSimulation';
 import './TransactionFlow.css';
 
 interface Transaction {

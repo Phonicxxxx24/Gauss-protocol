@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phase } from './GaussSimulation';
+import type { Phase } from './GaussSimulation';
 import './LogVisualization.css';
 
 interface Transaction {
