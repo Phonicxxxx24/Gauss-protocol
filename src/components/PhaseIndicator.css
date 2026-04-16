@@ -1,0 +1,39 @@
+.phase-indicator {
+  border: 3px solid;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.phase-header {
+  padding: 15px 20px;
+  color: white;
+}
+
+.phase-header h2 {
+  font-size: 1.3em;
+  margin: 0;
+  font-weight: 600;
+}
+
+.phase-content {
+  padding: 15px 20px;
+}
+
+.phase-content p {
+  margin: 0 0 12px 0;
+  color: #555;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+.phase-badge {
+  display: inline-block;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85em;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}

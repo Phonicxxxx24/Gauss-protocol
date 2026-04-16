@@ -1,0 +1,57 @@
+:root {
+  --bg: #010101;
+  --surface: rgba(232, 227, 213, 0.08);
+  --surface-strong: rgba(232, 227, 213, 0.14);
+  --border: rgba(169, 221, 211, 0.42);
+  --text: #e8e3d5;
+  --muted: rgba(232, 227, 213, 0.74);
+  --accent: #a9ddd3;
+  --accent-soft: rgba(169, 221, 211, 0.16);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Space Grotesk', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(169, 221, 211, 0.16), transparent 32%),
+    radial-gradient(circle at 88% 6%, rgba(232, 227, 213, 0.08), transparent 22%),
+    linear-gradient(150deg, #010101 0%, #0a0a09 52%, #171614 100%);
+  min-height: 100vh;
+  color: var(--text);
+}
+
+.app {
+  min-height: 100vh;
+  padding: 22px;
+}
+
+.app-header {
+  text-align: center;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  font-size: clamp(1.8rem, 2.8vw, 2.7rem);
+  margin-bottom: 8px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.app-header p {
+  max-width: 860px;
+  margin: 0 auto;
+  font-size: clamp(0.95rem, 1.3vw, 1.05rem);
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.app-main {
+  max-width: 1240px;
+  margin: 0 auto;
+}

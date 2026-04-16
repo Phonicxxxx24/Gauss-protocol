@@ -1,0 +1,99 @@
+.log-visualization {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.log-section {
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 15px;
+  background: #f5f5f5;
+}
+
+.log-section h3 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 1.1em;
+}
+
+.log-description {
+  margin: 0 0 12px 0;
+  color: #888;
+  font-size: 0.85em;
+  line-height: 1.4;
+}
+
+.log-entries {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.log-entry {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9em;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-height: 40px;
+  cursor: pointer;
+}
+
+.log-entry:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.log-entry.coordination {
+  opacity: 0.9;
+}
+
+.log-entry.transaction {
+  opacity: 1;
+}
+
+.entry-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 50%;
+  font-size: 0.75em;
+}
+
+.entry-label {
+  white-space: nowrap;
+}
+
+.entry-icon {
+  font-size: 1.2em;
+}
+
+.empty-log {
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+  font-style: italic;
+  background: white;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.exclusion-note {
+  background: #fff3cd;
+  border: 2px solid #ffc107;
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 0.9em;
+  color: #856404;
+  line-height: 1.5;
+}
